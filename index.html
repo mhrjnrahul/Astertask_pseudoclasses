@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        a{
+            text-decoration: none;
+            color: black;
+        }
+
+        a:visited{
+            color: purple;
+        }   
+
+        a:link{
+            color: green;
+        }
+        a:hover{
+            color: orange;
+            text-decoration: underline;
+        }
+
+        a:active{
+            color: red;
+        }
+
+        ul li:first-child{
+            color: blue;
+            background-color: lightgray;
+            font-weight: bold;
+        }
+
+        ul li:last-child{
+            color: white;
+            background-color: black;
+            font-style: italic;
+        }
+
+        ul li:nth-child(odd){
+            color: white;
+            background-color: green;
+            text-decoration: underline;
+        }
+
+        ul li:nth-child(even){
+            color: black;
+            background-color: yellow;
+            font-weight: bold;
+        }
+
+        button{
+            width: 100px;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            justify-content: center;
+            margin: 0 auto;
+        }
+
+        form{
+            border: 1px solid black;
+            margin: 0 40%;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        input:focus{
+            border-color: red;
+            outline: none;
+        }
+
+        input:checked{
+            accent-color: green;
+            outline: red;
+        }
+
+        input:disabled{
+            background-color: orange;
+        }
+
+        div:has(h2 + p){
+            background-color: lightblue;
+            padding: 10px;
+        }
+
+        button {
+            background-color: rgb(10, 156, 204);
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            width: 50%;
+        }
+
+        button:hover{
+            background-color: red;
+            color: white;
+        }
+
+        button:active{
+            background-color: bisque;
+            color: aqua;
+        }
+
+        button:focus{
+            border: 2px solid red;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <button>Click Me!</button>
+
+        <button>Click Me Too!</button>
+
+        <button>And Me!</button>
+    </div>
+
+    <div>
+        <a href="https://www.google.com">Google</a>
+        <a href="https://www.facebook.com">Facebook</a>
+        <a href="https://www.twitter.com">Twitter</a>
+        <a href="https://www.instagram.com">Instagram</a>
+    </div>
+
+    <div>
+        <ul>
+            <li>Item One</li>
+            <li>Item Two</li>
+            <li>Item Three</li>
+            <li>Item Four</li>
+            <li>Item Five</li>
+            <li>Item Six</li>
+            <li>Item Seven</li>
+        </ul>
+    </div>
+
+    <form>
+        <div style="display: flex; flex-direction: column; width: 300px; gap: 10px;">
+            <div>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name">
+            </div>
+
+            <div>
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" disabled>  
+            </div>
+
+            <div>
+                <label for="gender">Gender</label>
+                <input type="radio" id="male" name="gender" value="male"><label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female"><label for="female">Female</label>
+                <input type="radio" id="other" name="gender" value="other"><label for="other">Other</label>
+            </div>
+
+            <div class="check">
+                <label for="interests">Interests</label>
+                <input type="checkbox">Sports
+                <input type="checkbox">Music
+                <input type="checkbox" disabled>Reading
+            </div>
+
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+
+    <div>
+        <h2>aihsdfkadsf</h2>
+        <p>asdfasdfsadflorem2</p>
+    </div>
+    <div>
+        <p>asdfasdfasdfas</p>
+    </div>
+</body>
+</html>
